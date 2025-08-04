@@ -1,20 +1,19 @@
 public class main {
     public static void main(String[] args) {
-        Employee e=new Employee();
+        Address a1 =new Address("jammu","j&k",180004 );
+       // Employee e1=new Employee("Udhav gupta","SDE 2",100000,a1,"05/03/2003");
 
-        e.setEmpName("Sanat Mahajan");
-        e.setEmpAddress("Kormangala");
-        e.setEmpDesignation("Senior Software Developer");
-        e.setEmpSalary(100000);
-        e.setEmpDOB("05/03/2003");
-//        for(int i=0;i<5;i++) {
-//            System.out.println(e.toString());
-//        }
-        int n=5;
-        int i=0;
-        while ( i<n){
-            System.out.println(e.toString());
-            i++;
-        }
+       // System.out.println(e1.toString());
+
+        Person p1=new Person("Udhav",22,a1);
+        Student s1=new Student(p1.getName(), p1.getAge(),a1,102,"9.2cgpa");
+        Emp e3=new Emp(p1.getName(), p1.getAge(),a1,279993,"Ass.Manager",62000);
+        System.out.println(s1);
+        System.out.println();
+        System.out.println(e3);
+        System.out.println();
+        e3.onLeave();
+
+
     }
 }
